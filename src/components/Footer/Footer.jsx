@@ -33,7 +33,7 @@ const Footer = () => {
             custom={0}
             viewport={{ once: true, amount: 0.5 }}
           >
-            <h1 className="text-3xl font-bold uppercase">Coders Coffee</h1>
+            <h1 className="text-3xl font-bold uppercase">Coders Brew</h1>
             <p className="text-sm max-w-[300px]">
               Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nisi
               quidem recusandae iure vitae facere doloremque cupiditate ipsum
@@ -107,8 +107,8 @@ const Footer = () => {
         {/* copyright section */}
         <div className="text-center mt-8 pt-8 border-t-2 ">
           <p className="text-sm">
-            &copy; {new Date().getFullYear()} COders Coffee . All rights
-            reserved.
+            &copy; {new Date().getFullYear()} Coders Brew by UsmanTech.in . All
+            rights reserved.
           </p>
         </div>
       </div>

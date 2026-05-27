@@ -1,5 +1,4 @@
 import React from "react";
-import TailGrid from "./components/Hero/TailGrid";
 import Hero from "./components/Hero/Hero";
 import Services from "./components/Services/Services";
 import WhereToBuy from "./components/WhereToBuy/WhereToBuy";

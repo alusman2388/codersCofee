@@ -26,7 +26,7 @@ const Navbar = ({ sidebar, setSidebar }) => {
         >
           {/* logo section */}
           <motion.h1 className="text-2xl font-semibold uppercase">
-            <span className="text-primary">Coders</span> Coffee.
+            <span className="text-primary">Coders</span> Brew.
           </motion.h1>
           {/* Hamburger menu section */}
           <motion.div
